@@ -1,0 +1,4 @@
+experiment,evaluation_dataset,feature_count,accuracy,precision,recall,f1_score,true_negative,false_positive,false_negative,true_positive,notes
+Experiment 1 - paper reproduction,ICU test split,10,0.996485,0.996460,0.995258,0.995858,,,,,Stratified 70/30 split; Random Forest trained and tested on ICU
+Experiment 2A - internal baseline,ICU test split,6,0.993040,0.993241,0.990349,0.991793,,,,,Six shared features; trained and tested on ICU
+Experiment 2B - cross-dataset test,MQTTset,6,0.668923,0.624426,0.995188,0.767370,5445,14555,117,24199,ICU-trained model applied to MQTTset without retraining

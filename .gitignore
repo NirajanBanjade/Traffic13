@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and notebooks
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+
+# Raw datasets are large and may have redistribution restrictions
+data/icu/**
+data/mqttset/**
+!data/icu/.gitkeep
+!data/mqttset/.gitkeep
+
+# Optional generated models and local logs
+models/
+*.joblib
+*.pkl
+*.log
+
