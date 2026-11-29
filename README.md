@@ -88,6 +88,67 @@ each MQTTset capture rather than a random sample, and covers only the
 legitimate, brute-force, flood, and SlowITe files. These results therefore
 measure this specific transfer experiment, not production readiness.
 
+## Scholarly references and research lineage
+
+### 1. Foundational research (2020)
+
+Ghazanfar, S., Hussain, F., Rehman, A. U., Fayyaz, U. U., Shahzad, F., &
+Shah, G. A. (2020). *IoT-Flock: An Open-source Framework for IoT Traffic
+Generation*. IEEE International Conference on Emerging Trends in Smart
+Technologies (ICETST).
+
+- DOI: <https://doi.org/10.1109/ICETST49965.2020.9080732>
+- Open-access version: <https://arxiv.org/abs/2004.00844>
+
+This paper introduces IoT-Flock, an open-source framework for generating IoT
+network traffic using the MQTT and CoAP protocols. It provides the
+technological foundation for the original research by enabling the generation
+of normal and malicious network traffic.
+
+**Citation relationship:** The original research paper cites this work as
+Reference [16] and uses IoT-Flock to generate the IoT healthcare dataset.
+
+### 2. Original research (2021)
+
+Hussain, F., et al. (2021). *A Framework for Malicious Traffic Detection in
+IoT Healthcare Environment*. Sensors, 21(9), 3025.
+
+- DOI: <https://doi.org/10.3390/s21093025>
+
+This paper proposes a machine learning-based framework for detecting malicious
+network traffic in IoT healthcare environments.
+
+Our project partially reproduces its Random Forest classification methodology
+and extends the investigation by evaluating the trained model on an independent
+dataset, MQTTset, to examine cross-dataset generalization.
+
+### 3. Subsequent research (2022)
+
+Husnain, M., et al. (2022). *Preventing MQTT Vulnerabilities Using IoT-Enabled
+Intrusion Detection System*. Sensors, 22(2), 567.
+
+- DOI: <https://doi.org/10.3390/s22020567>
+
+This research investigates MQTT protocol vulnerabilities and proposes an
+intrusion detection mechanism that identifies and blocks malformed MQTT
+packets at the network level.
+
+**Citation relationship:** This paper explicitly cites the original 2021
+research as Reference [1]. It continues the broader investigation of IoT
+network security by focusing on protocol-level vulnerability detection and
+prevention rather than directly extending the original Random Forest
+classifier.
+
+### Relationship to this project
+
+The research lineage demonstrates the progression from IoT traffic generation
+to machine learning-based malicious traffic detection and protocol-level
+intrusion prevention.
+
+This project contributes to this research area by investigating whether a
+machine learning model trained on one IoT environment can reliably detect
+malicious traffic in a different IoT environment.
+
 ## Data sources
 
 - ICU source repository: <https://github.com/ThingzDefense/Malicious-Traffic-Detection-in-IoT-Healthcare-Environment>
