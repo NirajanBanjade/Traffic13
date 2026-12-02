@@ -9,43 +9,6 @@ The implementation has two stages:
 1. Train and evaluate a 10-feature Random Forest on the original ICU dataset.
 2. Train a second model on the six features shared by ICU and MQTTset, then
    evaluate it on both a held-out ICU split and MQTTset without retraining.
-   ## Feature Selection
-
-The original research paper used ten network traffic features to train the Random Forest model. After comparing the ICU Healthcare dataset with the independent MQTTset dataset, we identified six features that were consistently available across both datasets.
-
-### Shared Features
-
-| Feature | Description |
-|---|---|
-| `tcp.time_delta` | Time between TCP packets within a stream |
-| `mqtt.hdrflags` | MQTT header flags |
-| `mqtt.msgtype` | MQTT message type |
-| `mqtt.qos` | Quality of Service level |
-| `mqtt.retain` | Message retention flag |
-| `mqtt.ver` | MQTT protocol version |
-
-### Excluded Features
-
-The following four features were excluded from cross-dataset testing because they were not consistently available across both datasets:
-
-- `frame.time_delta`
-- `tcp.flags.ack`
-- `tcp.flags.push`
-- `tcp.flags.reset`
-
-### Impact on Experimental Results
-
-Experiment 1 used all ten original features, while Experiments 2A and 2B used only the six shared features.
-
-Reducing the number of features had minimal impact on the model's performance within the original ICU dataset. However, testing the model on MQTTset resulted in a significant decrease in accuracy.
-
-| Experiment | Features | Accuracy |
-|---|---:|---:|
-| Experiment 1 | 10 | 99.65% |
-| Experiment 2A | 6 | 99.30% |
-| Experiment 2B | 6 | 66.89% |
-
-These results suggest that differences between the datasets, rather than feature reduction alone, may have contributed to the decrease in performance. Further testing would be necessary to determine the specific causes.
 
 ## Main results
 
@@ -115,6 +78,44 @@ The ten paper-selected features are `frame.time_delta`, `tcp.time_delta`,
 `mqtt.msgtype`, `mqtt.qos`, `mqtt.retain`, and `mqtt.ver`. The shared-feature
 experiment omits `frame.time_delta` and the three TCP flag fields, leaving six
 features that are consistently available in both dataset variants.
+
+## Feature Selection
+
+The original research paper used ten network traffic features to train the Random Forest model. After comparing the ICU Healthcare dataset with the independent MQTTset dataset, we identified six features that were consistently available across both datasets from the 10 paper-selected features.
+
+### Shared Features
+
+| Feature | Description |
+|---|---|
+| `tcp.time_delta` | Time between TCP packets within a stream |
+| `mqtt.hdrflags` | MQTT header flags |
+| `mqtt.msgtype` | MQTT message type |
+| `mqtt.qos` | Quality of Service level |
+| `mqtt.retain` | Message retention flag |
+| `mqtt.ver` | MQTT protocol version |
+
+### Excluded Features
+
+The following four features were excluded from cross-dataset testing because they were not consistently available across both datasets:
+
+- `frame.time_delta`
+- `tcp.flags.ack`
+- `tcp.flags.push`
+- `tcp.flags.reset`
+
+### Impact on Experimental Results
+
+Experiment 1 used all ten original features, while Experiments 2A and 2B used only the six shared features.
+
+Reducing the number of features had minimal impact on the model's performance within the original ICU dataset. However, testing the model on MQTTset resulted in a significant decrease in accuracy.
+
+| Experiment | Features | Accuracy |
+|---|---:|---:|
+| Experiment 1 | 10 | 99.65% |
+| Experiment 2A | 6 | 99.30% |
+| Experiment 2B | 6 | 66.89% |
+
+These results suggest that differences between the datasets, rather than feature reduction alone, may have contributed to the decrease in performance. Further testing would be necessary to determine the specific causes.
 
 ## Interpretation and limitations
 
