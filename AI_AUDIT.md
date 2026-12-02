@@ -61,6 +61,11 @@ to the stored outputs rather than a new execution.
   final human review.
 - The high cross-dataset false-positive rate is a research result, not evidence
   that this model is safe for clinical or operational deployment.
+  ## Reviewer AI Usage
+
+AI assistance was used during the review process to help develop additional visualizations, calculate performance metrics, interpret experimental results, and organize the written reviewer assessment.
+
+The analysis was based on the existing experimental results and dataset information. AI also assisted with identifying potential limitations and suggesting directions for future research. The reviewer examined the generated outputs and incorporated the findings into the final notebook.
 
 ## Disclosure statement
 
