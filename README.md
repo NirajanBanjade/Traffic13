@@ -157,3 +157,18 @@ malicious traffic in a different IoT environment.
 Review each dataset's license and terms before redistributing it. MQTTset is
 identified in the source notebook as CC BY-NC-SA 4.0.
 
+## Reviewer Analysis and Validation
+
+As part of the project review, additional analysis was conducted to evaluate the reliability of the model and identify potential limitations.
+
+The reviewer contributions included:
+
+- Comparison of experimental results with the original research paper.
+- Visualization of accuracy and classification errors.
+- Calculation of additional performance metrics, including specificity and false-positive rates.
+- Analysis of classification errors across individual traffic categories.
+- Investigation of missing feature values.
+- Identification of experimental limitations and recommendations for future research.
+
+The review found that approximately 99.20% of classification errors in Experiment 2B came from normal traffic. These findings highlight the importance of evaluating model performance across independent datasets rather than relying solely on accuracy.
+
