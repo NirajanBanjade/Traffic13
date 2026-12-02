@@ -1,5 +1,17 @@
 # AI Usage Audit
 
+
+## AI AUDIT Logistics
+CS 4379H Cryptography, Fall 2026
+
+Team name / number: Traffic13 / 13
+
+Paper: *A Framework for Malicious Traffic Detection in IoT Healthcare Environment*
+
+Paper Link: https://www.mdpi.com/1424-8220/21/9/3025
+
+AI assistant(s) used: Claude (Sonnet 5.5)
+
 ## Scope
 
 AI assistance was used to reorganize the existing `traffic_pjt.ipynb` research
@@ -61,11 +73,15 @@ to the stored outputs rather than a new execution.
   final human review.
 - The high cross-dataset false-positive rate is a research result, not evidence
   that this model is safe for clinical or operational deployment.
-  ## Reviewer AI Usage
+## Reviewer AI Usage
 
 AI assistance was used during the review process to help develop additional visualizations, calculate performance metrics, interpret experimental results, and organize the written reviewer assessment.
 
 The analysis was based on the existing experimental results and dataset information. AI also assisted with identifying potential limitations and suggesting directions for future research. The reviewer examined the generated outputs and incorporated the findings into the final notebook.
+
+## Quanta AI Usage
+
+AI was used in assistnace for the "Impact" section in the presentation for how the paper made an impact (why it's contributions were needed). Also, for coming up with possible future works where other research can be done based on this paper. This was reviewed and supported by the "Conclusion" section from the paper.
 
 ## Disclosure statement
 
